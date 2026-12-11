@@ -1,0 +1,15 @@
+[package]
+name = "cranelift-macho-consumer"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[dependencies]
+cranelift-object = { path = "historical/cranelift-object", default-features = false }
+cranelift-codegen = { version = "=0.135.0", default-features = false, features = ["std", "arm64", "unwind"] }
+cranelift-module = "=0.135.0"
+
+[profile.dev]
+debug = 0
+
