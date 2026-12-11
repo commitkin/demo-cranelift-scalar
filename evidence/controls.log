@@ -1,0 +1,147 @@
+Recorded on Apple silicon macOS. $WORK replaces the temporary checkout path.
+
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: aarch64-apple-darwin
+release: 1.100.1
+LLVM version: 23.1.5
+LLVM (http://llvm.org/):
+  LLVM version 23.1.5-rust-1.100.1-stable
+  Optimized build.
+
+parent object 28f9faa384ab212912085d755724903049d04405
+     Locking 1 package to highest Rust 1.100.1 compatible version
+      Adding object v0.39.1 (/tmp/ck-macho.X9oFkI/scalar-controls/object-28f9faa384ab212912085d755724903049d04405)
+Cargo selected object 0.39.1 at /tmp/ck-macho.X9oFkI/scalar-controls/object-28f9faa384ab212912085d755724903049d04405/Cargo.toml
+_answer type=Section (0xE), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.55s
+
+candidate object 7f426a5a1d1bd360be09696fc0d4ef0da67fbbb0
+Cargo selected object 0.39.1 at /tmp/ck-macho.X9oFkI/scalar-controls/object-7f426a5a1d1bd360be09696fc0d4ef0da67fbbb0/Cargo.toml
+    Finished `test` profile [unoptimized] target(s) in 9.30s
+     Running tests/scalar.rs (/tmp/ck-macho.X9oFkI/target135/debug/build/cranelift-macho-consumer/ff836fb66117bfc8/out/scalar-ff836fb66117bfc8)
+
+running 1 test
+
+thread 'exported_integer_is_defined_in_read_only_constant_data' (8166376) panicked at tests/scalar.rs:26:5:
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test exported_integer_is_defined_in_read_only_constant_data ... FAILED
+
+failures:
+
+failures:
+    exported_integer_is_defined_in_read_only_constant_data
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+error: test failed, to rerun pass `--test scalar`
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+retry object 7f426a5a1d1bd360be09696fc0d4ef0da67fbbb0
+Cargo selected object 0.39.1 at /tmp/ck-macho.X9oFkI/scalar-controls/object-7f426a5a1d1bd360be09696fc0d4ef0da67fbbb0/Cargo.toml
+    Finished `test` profile [unoptimized] target(s) in 0.04s
+     Running tests/scalar.rs (/tmp/ck-macho.X9oFkI/target135/debug/build/cranelift-macho-consumer/ff836fb66117bfc8/out/scalar-ff836fb66117bfc8)
+
+running 1 test
+
+thread 'exported_integer_is_defined_in_read_only_constant_data' (8166481) panicked at tests/scalar.rs:26:5:
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test exported_integer_is_defined_in_read_only_constant_data ... FAILED
+
+failures:
+
+failures:
+    exported_integer_is_defined_in_read_only_constant_data
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+error: test failed, to rerun pass `--test scalar`
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+fixed-order object 7f426a5a1d1bd360be09696fc0d4ef0da67fbbb0
+Cargo selected object 0.39.1 at /tmp/ck-macho.X9oFkI/scalar-controls/object-7f426a5a1d1bd360be09696fc0d4ef0da67fbbb0/Cargo.toml
+_answer type=Section (0xE), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.36s
+
+before-964 object 7caf64f4f6b958d3b8b491b04a07aa987f4fd07f
+Cargo selected object 0.39.1 at /tmp/ck-macho.X9oFkI/scalar-controls/object-7caf64f4f6b958d3b8b491b04a07aa987f4fd07f/Cargo.toml
+    Finished `test` profile [unoptimized] target(s) in 7.17s
+     Running tests/scalar.rs (/tmp/ck-macho.X9oFkI/target135/debug/build/cranelift-macho-consumer/e67bf4bc06e20013/out/scalar-e67bf4bc06e20013)
+
+running 1 test
+
+thread 'exported_integer_is_defined_in_read_only_constant_data' (8167760) panicked at tests/scalar.rs:26:5:
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test exported_integer_is_defined_in_read_only_constant_data ... FAILED
+
+failures:
+
+failures:
+    exported_integer_is_defined_in_read_only_constant_data
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+error: test failed, to rerun pass `--test scalar`
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+after-964 object 441d84e0e88249815b09756e3b9c3d9a5b0157e4
+Cargo selected object 0.39.1 at /tmp/ck-macho.X9oFkI/scalar-controls/object-441d84e0e88249815b09756e3b9c3d9a5b0157e4/Cargo.toml
+    Finished `test` profile [unoptimized] target(s) in 7.30s
+     Running tests/scalar.rs (/tmp/ck-macho.X9oFkI/target135/debug/build/cranelift-macho-consumer/3d51faf5596ceff1/out/scalar-3d51faf5596ceff1)
+
+running 1 test
+
+thread 'exported_integer_is_defined_in_read_only_constant_data' (8168490) panicked at tests/scalar.rs:26:5:
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test exported_integer_is_defined_in_read_only_constant_data ... FAILED
+
+failures:
+
+failures:
+    exported_integer_is_defined_in_read_only_constant_data
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+
+error: test failed, to rerun pass `--test scalar`
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+release object 400e64fbcb03fddb4b1ae8aef1868976ab999acc
+    Updating crates.io index
+     Locking 1 package to highest Rust 1.100.1 compatible version
+    Updating object v0.39.1 (/tmp/ck-macho.X9oFkI/scalar-controls/object-400e64fbcb03fddb4b1ae8aef1868976ab999acc) -> v0.40.0
+Cargo selected object 0.40.0 at /tmp/ck-macho.X9oFkI/scalar-controls/object-400e64fbcb03fddb4b1ae8aef1868976ab999acc/Cargo.toml
+    Finished `test` profile [unoptimized] target(s) in 9.89s
+     Running tests/scalar.rs (/tmp/ck-macho.X9oFkI/target135/debug/build/cranelift-macho-consumer/a4733f36651b97fe/out/scalar-a4733f36651b97fe)
+
+running 1 test
+
+thread 'exported_integer_is_defined_in_read_only_constant_data' (8169479) panicked at tests/scalar.rs:26:5:
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test exported_integer_is_defined_in_read_only_constant_data ... FAILED
+
+failures:
+
+failures:
+    exported_integer_is_defined_in_read_only_constant_data
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.63s
+
+error: test failed, to rerun pass `--test scalar`
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+release-fixed object 400e64fbcb03fddb4b1ae8aef1868976ab999acc
+Cargo selected object 0.40.0 at /tmp/ck-macho.X9oFkI/scalar-controls/object-400e64fbcb03fddb4b1ae8aef1868976ab999acc/Cargo.toml
+_answer type=Section (0xE), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.05s
