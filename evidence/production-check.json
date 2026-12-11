@@ -1,0 +1,31 @@
+{
+  "pr": "https://github.com/commitkin/demo-rust-object/pull/1",
+  "head": "cba5b2cf7d67adfc8b80f27fffda78d2924d0ea7",
+  "base": "72e6ee66ad5b0022577ef56197817e1552478cc1",
+  "test_merge": "a5b194016e6bb9960f74fbf27e33119dae87d628",
+  "head_and_merge_tree": "ce09767d634ab5ca44dac0a741f0ac8cf72e45e0",
+  "app": {
+    "id": 2043789,
+    "slug": "commitkin",
+    "html_url": "https://github.com/apps/commitkin"
+  },
+  "check": {
+    "id": 150269220742,
+    "name": "Commitkin / downstream compatibility",
+    "status": "completed",
+    "conclusion": "failure",
+    "head_sha": "cba5b2cf7d67adfc8b80f27fffda78d2924d0ea7",
+    "html_url": "https://github.com/commitkin/demo-rust-object/runs/150269220742",
+    "details_url": "https://app.commitkin.com/runs/01a266ba-700e-7137-8b03-ab1d45c99314",
+    "completed_at": "2026-12-11T20:12:26Z"
+  },
+  "summary": "A consumer passed on the base and produced a repeatable test or compiler failure on the proposed merge.",
+  "consumer_commit": "e448a2aad154823472fd9422adcaca40e3e4efae",
+  "comparison_job": "https://github.com/commitkin/demo-cranelift-scalar/actions/runs/48865971504/job/150269250457",
+  "verification_job": "https://github.com/commitkin/demo-cranelift-scalar/actions/runs/48864431808/job/150263780984",
+  "verdict": "regression",
+  "reason": "candidate_failed",
+  "runner_version": "1.0.2",
+  "control_log": "https://github.com/commitkin/demo-cranelift-scalar/blob/aa8d7c7980697ff2b1cd9263a6215c1b39995787/evidence/controls.log",
+  "upstream_and_demo_patch_id": "153fd563d8be618f2959e58b2451c3a10800f452"
+}

@@ -1,0 +1,31 @@
+Selected native runner records from the downstream Actions job. Failure strings are decoded from JSON.
+https://github.com/commitkin/demo-cranelift-scalar/actions/runs/48865971504/job/150269250457
+Consumer e448a2aad154823472fd9422adcaca40e3e4efae
+
+Parent
+COMMITKIN_PACKAGE {"artifact": "f4e3897e0d53a070c04a001336f02a867cef72d4fae78a6dc2973aca0f6f856b", "installed": "f4e3897e0d53a070c04a001336f02a867cef72d4fae78a6dc2973aca0f6f856b", "dependencies": "4774012a3c644e28d1826d16b91484f82101ef9f8e75df62a882aacd8bb5398f", "selected_version": "0.39.1"}
+passed=1
+
+Candidate
+COMMITKIN_PACKAGE {"artifact": "35360f39d10431d6fa7876a4c3fa47295aaca3a86d6e087cef860bb32c530476", "installed": "35360f39d10431d6fa7876a4c3fa47295aaca3a86d6e087cef860bb32c530476", "dependencies": "4774012a3c644e28d1826d16b91484f82101ef9f8e75df62a882aacd8bb5398f", "selected_version": "0.39.1"}
+passed=0
+scalar::exported_integer_is_defined_in_read_only_constant_data · thread 'exported_integer_is_defined_in_read_only_constant_data' panicked at tests/scalar.rs:26:5:
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+Candidate retry
+COMMITKIN_PACKAGE {"artifact": "35360f39d10431d6fa7876a4c3fa47295aaca3a86d6e087cef860bb32c530476", "installed": "35360f39d10431d6fa7876a4c3fa47295aaca3a86d6e087cef860bb32c530476", "dependencies": "4774012a3c644e28d1826d16b91484f82101ef9f8e75df62a882aacd8bb5398f", "selected_version": "0.39.1"}
+passed=0
+scalar::exported_integer_is_defined_in_read_only_constant_data · thread 'exported_integer_is_defined_in_read_only_constant_data' panicked at tests/scalar.rs:26:5:
+Expected a defined external section symbol for the integer 0x12345678. LLVM reported _answer type=Undef (0x0), symbol section=__const (0x1), value=0x0; __TEXT,__const bytes=78 56 34 12
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+Command verification
+https://github.com/commitkin/demo-cranelift-scalar/actions/runs/48864431808/job/150263780984
+
+Verification attempt 1
+COMMITKIN_PACKAGE {"artifact": "f4e3897e0d53a070c04a001336f02a867cef72d4fae78a6dc2973aca0f6f856b", "installed": "f4e3897e0d53a070c04a001336f02a867cef72d4fae78a6dc2973aca0f6f856b", "dependencies": "4774012a3c644e28d1826d16b91484f82101ef9f8e75df62a882aacd8bb5398f", "selected_version": "0.39.1"}
+passed=1
+
